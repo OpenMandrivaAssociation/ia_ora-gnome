@@ -12,6 +12,11 @@ License:	GPLv2
 Group:		Graphical desktop/GNOME
 Url:		https://www.mandrivalinux.com/
 Source0:	%{name}-%{version}.tar.bz2
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(gtk+-2.0)
 Requires:	gnome-icon-theme
 Requires:	ia_ora-gnome-gtk2-engine
